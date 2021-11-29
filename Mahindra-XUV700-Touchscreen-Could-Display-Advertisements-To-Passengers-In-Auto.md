@@ -1,0 +1,17 @@
+Mahindra XUV700 happens to be one of the most loaded product in its member as it comes along with a long point list. These point include a binary screen layout, including a large infotainment and a digital instrument cluster, Position 2 ADAS – Autonomous Driving Assist Systems, lane keep help, adaptive voyage control,etc. 
+ 
+ In addition to the features revealed formerly, there are a many new effects which is regularly participated by separate possessors of [xuv700](https://mycounter.ua/go.php?https://voltrange.com/)who have entered delivery. Most likely update from XUV700 possessors is the real world avail. Utmost are getting real world avail in the range of 10 to 14 kmpl. Another intriguing update participated by XUV700 possessors, is the option of in- auto advertisements. 
+
+ Munish Sharma from the Mahindra XUV700 Owners Group has participated an intriguing update about his XUV700. Inside the Connected App settings of the XUV700 touchscreen system, he has plant the option of 
+. 
+ Announcement. As of now, it isn't clear as to what will be offered as advertisements if the option is enabled. Interestingly, Munish has plant out that there's an option to disable announcements on the infotainment system. This presumably means that Mahindra has erected in a functionality to display advertisements on the infotainment, still thankfully it has also erected in a functionality to disable the advertisements, as per the preference of the possessors. 
+
+ 
+ The announcements or pop-ups could be related to new/ forthcoming Mahindra products or a memorial to extend the vehicle’s bond or Road Side Assistance (RSA). It's also possible that Mahindra could add some value added services (like their own music streaming,[business](https://community.rsa.com/t5/custom/page/page-id/ExternalRedirect?url=https://voltrange.com/) updates, etc) in the XUV. These could be free or could bring lower with advertisements enabled. 
+Mahindra XUV700 Delivery Time Mahindra has clocked over 70k bookings for theXUV700.However, they aim to deliver 14k units by medial Jan 2022 – depending on the corridor force, If these. Petrol XUV700 SUV deliveries started last month while deliver of diesel XUV700 is to start in the last week of Nov 2021. Those who have reserved Mahindra XUV700, have started entering their anticipated delivery date. 
+ 
+ Some of the possessors aren't happy with the huge detention. These possessors claim to have reserved on the first day when the sanctioned bookings opened on 7th Oct 2021. In malignancy of reserving on the first day, some have gotten XUV700 delivery date for Nov 2022. Talking about the SUV, Mahindra has offered both, petrol and diesel machine options on the XUV700. 
+These include a 2 litre GDI mStallion 200 hp turbo petrol motor which can churn out 380 Nm of maximum necklace. The diesel machine option happens to be a tried and tested2.2 liter turbo diesel mHawk unit which is able of tattling out 450 Nm of peak necklace and 182 hp of power. Transmission options include a 6- speed primer gearbox and a 6- speed bus-box. 
+ 
+ Option of All Wheel Drive functionality too has been handed on certain variants. On the safety front, the XUV700 has scored a 5- star safety standing for adult inhabitants. In the child inhabitant department, the XUV700 scored a 4- star safety standing. Trim options include 4 variants, videlicet the entry position MX trim and AX3, AX5 and AX7. Seating options include both, 
+.
